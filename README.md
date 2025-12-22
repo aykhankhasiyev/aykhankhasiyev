@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi there 👋 I'm Aykhan Khasiyev
 
-<!--
-**aykhankhasiyev/aykhankhasiyev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student  
+💻 Aspiring **Java Backend Developer**  
+🌱 Currently learning **Java, Spring Boot, REST APIs, SQL**  
+🚀 Actively building backend projects and applying for internships
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Technologies & Tools
+- **Languages:** Java, SQL, JavaScript (basic)
+- **Backend:** Spring Boot, Spring Security, JPA/Hibernate
+- **Databases:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, IntelliJ IDEA, Postman
+- **Other:** RESTful APIs, MVC architecture, basic Docker
+
+---
+
+### 📌 What I'm Working On
+- Backend projects to strengthen real-world development skills  
+- Learning best practices in **clean code** and **system design**  
+- Improving my **English** for professional communication
+
+---
+
+### 🎯 Goals
+- Become a strong **Java Backend Developer**
+- Gain hands-on experience through internships
+- Contribute to real-world and open-source projects
+
+---
+
+### 📫 How to Reach Me
+- GitHub: [github.com/aykhankhasiyev](https://github.com/aykhankhasiyev)
+- LinkedIn: *(https://www.linkedin.com/in/aykhan-khasiyev-6a0049292/)*
+
+---
+
+⭐ Feel free to explore my repositories and follow my journey!
