@@ -30,10 +30,6 @@
 
 ---
 
-### 📫 How to Reach Me
+###  How to Reach Me
 - GitHub: [github.com/aykhankhasiyev](https://github.com/aykhankhasiyev)
 - LinkedIn: *(https://www.linkedin.com/in/aykhan-khasiyev-6a0049292/)*
-
----
-
-⭐ Feel free to explore my repositories and follow my journey!
