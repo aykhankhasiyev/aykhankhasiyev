@@ -1,13 +1,13 @@
-## Hi there 👋 I'm Aykhan Khasiyev
+## Hi there, I'm Aykhan Khasiyev
 
-🎓 Computer Science student  
-💻 Aspiring **Java Backend Developer**  
-🌱 Currently learning **Java, Spring Boot, REST APIs, SQL**  
-🚀 Actively building backend projects and applying for internships
+ Computer Science student  
+ Aspiring **Java Backend Developer**  
+ Currently learning **Java, Spring Boot, REST APIs, SQL**  
+ Actively building backend projects and applying for internships
 
 ---
 
-### 🔧 Technologies & Tools
+###  Technologies & Tools
 - **Languages:** Java, SQL, JavaScript (basic)
 - **Backend:** Spring Boot, Spring Security, JPA/Hibernate
 - **Databases:** MySQL, PostgreSQL
@@ -16,14 +16,14 @@
 
 ---
 
-### 📌 What I'm Working On
+###  What I'm Working On
 - Backend projects to strengthen real-world development skills  
 - Learning best practices in **clean code** and **system design**  
 - Improving my **English** for professional communication
 
 ---
 
-### 🎯 Goals
+###  Goals
 - Become a strong **Java Backend Developer**
 - Gain hands-on experience through internships
 - Contribute to real-world and open-source projects
